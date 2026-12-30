@@ -168,7 +168,7 @@
   }
   .outline-word .n { position: absolute; font-family: var(--hand); -webkit-text-stroke: 0; font-size: .38em; color: var(--magenta); }
   .intro { text-align: center; max-width: 56ch; margin: -10px auto 36px; color: var(--band-ink); opacity: .85; }
-  .panels { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+  .panels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
   .panel { display: flex; flex-direction: column; gap: 12px; }
   .panel .block {
     position: relative; border-radius: 6px; min-height: 330px; padding: 16px 14px;
@@ -247,8 +247,6 @@
   /* ---------- RESPONSIVE ---------- */
   @media (max-width: 960px) {
     .panels { grid-template-columns: 1fr 1fr; }
-    .panel:last-child { grid-column: 1 / -1; }
-    .panel:last-child .block { min-height: 220px; }
   }
   @media (max-width: 760px) {
     .about-grid { grid-template-columns: 1fr; gap: 20px; }
@@ -380,6 +378,7 @@
       <span class="n" style="left:48%;top:-12%">03</span>
       <span class="n" style="left:66%;bottom:-6%">04</span>
       <span class="n" style="right:6%;top:-8%">05</span>
+      <span class="n" style="left:86%;bottom:-10%">06</span>
     </div>
     <p class="intro">Things I've designed and built, from university coursework to systems people use every day.</p>
 
@@ -438,6 +437,17 @@
         <p>An online shop for D Senaya Craft, a handmade craft brand, with a product catalogue, LKR pricing and WhatsApp ordering with islandwide delivery.</p>
         <div class="plinks"><span>Live site coming soon</span></div>
       </article>
+
+      <article class="panel" data-shots="prettydesk" data-name="Pretty Desk">
+        <div class="block" style="--c:#FFD9B3">
+          <div class="chips"><span class="chip">Electron</span><span class="chip">JavaScript</span><span class="chip">HTML &amp; CSS</span><span class="chip">Windows</span></div>
+          <div class="big-n">6</div>
+        </div>
+        <span class="tag">Personal project · Desktop app</span>
+        <h3>Pretty Desk</h3>
+        <p>An aesthetic desktop widget app for Windows. A clock, calendar, to-do list, focus timer, notes, affirmations and photo box sit on the desktop, with colour themes and font styles that can follow your wallpaper. It installs from a setup file and updates itself from GitHub Releases.</p>
+        <div class="plinks"><a href="https://github.com/Radun111/pretty-desk" target="_blank" rel="noopener">Code ↗</a><a href="https://github.com/Radun111/pretty-desk/releases" target="_blank" rel="noopener">Download ↗</a></div>
+      </article>
     </div>
 
     <div class="design" id="design">
@@ -493,7 +503,7 @@
 <script>
   /* ---- Project screenshots ----
      Put screenshots in the images folder named like rhms-1.png, rhms-2.png ...
-     (jpg or png). Prefixes: rhms, waitlist, lostfound, crs, dsenaya.
+     (jpg or png). Prefixes: rhms, waitlist, lostfound, crs, dsenaya, prettydesk.
      Panels with no screenshots keep their plain design. */
   (function () {
     var MAX = 10, EXTS = ['jpg', 'png'];
